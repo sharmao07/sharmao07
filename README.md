@@ -33,6 +33,8 @@
   
 - 💬 **Ask me about** ... Discord bot architecture, tech stacks, or my plans for future!
   
+- 🏆 **Recognition:** Reported a low-severity vulnerability in VS Code (Workspace Trust) to Microsoft Security Response Center; assessed by MSRC and listed as "Sharma" on [Microsoft's Special Mentions page](https://msrc.microsoft.com/special-mention).
+  
 - ⚡ **Fun fact:** ... I am easily distracted by anything even remotely related to cats!
 ---
 
